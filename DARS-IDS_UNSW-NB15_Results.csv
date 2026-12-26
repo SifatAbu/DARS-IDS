@@ -1,0 +1,8 @@
+Mode,Drift,Attack,Macro_F1,Poison_Accept_%,Clean_Reject_%,Recovery_Steps,Overhead_ms
+unprotected,sudden,label_flip,0.8582,100.0,0.0,3006,0.711
+drift_only,sudden,label_flip,0.8469,100.0,0.0,1001,0.705
+no_shap,sudden,label_flip,0.8951,1.19,0.11,1001,1.07
+no_rollback,sudden,label_flip,0.8707,0.01,0.0,1001,1.405
+full_dars,sudden,label_flip,0.8965,1.87,0.0,1001,1.495
+full_dars,gradual,feature_manipulation,0.8506,24.18,0.01,1001,2.42
+full_dars,recurring,clean_label,0.8157,0.0,0.0,1001,1.524
