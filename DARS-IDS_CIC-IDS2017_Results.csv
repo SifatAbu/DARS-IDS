@@ -1,3 +1,0 @@
-Mode,Drift,Attack,Macro_F1,Poison_Accept_%,Clean_Reject_%,Recovery_Steps,Overhead_ms
-unprotected,sudden,label_flip,0.8712,100.0,0.0,24186,0.786
-full_dars,sudden,label_flip,0.9178,19.2,0.08,48000,1.664
